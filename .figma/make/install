@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+# The imported site has no project dependencies.
+exit 0
